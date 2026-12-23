@@ -5,6 +5,13 @@ The EXA-toolbox is a collection of useful scripts and views that you can add to 
 
 # Table of Contents
 
+- [View Performance Analyzer](view_performance_analyzer/README.md#exasol-view-performance-analyzer)
+  * [Why use it](view_performance_analyzer/README.md#why-use-it)
+  * [Disclaimer](view_performance_analyzer/README.md#disclaimer)
+  * [How to run it](view_performance_analyzer/README.md#how-to-run-it)
+  * [What it looks for](view_performance_analyzer/README.md#what-it-looks-for)
+  * [Check that the views work](view_performance_analyzer/README.md#check-that-the-views-work)
+  * [Before you change a view](view_performance_analyzer/README.md#before-you-change-a-view)
 - [JSON](json/README.md#json)
   * [JSON table script](json/README.md#json-table-script)
   * [JSON flattening script](json/README.md#json-flattening-script)
